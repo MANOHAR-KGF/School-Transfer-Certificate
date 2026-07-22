@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>School Transfer Certificate / ಶಾಲಾ ವರ್ಗಾವಣೆ ಪ್ರಮಾಣ ಪತ್ರ</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #e2e8f0;
+            margin: 0;
+            padding: 20px;
+        }
+        .page-container {
+            width: 210mm;
+            min-height: 297mm;
+            padding: 12mm 15mm;
+            margin: 0 auto 20px auto;
+            background: white;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+            box-sizing: border-box;
+            border-radius: 8px;
+            font-size: 10.5px;
+            line-height: 1.35;
+            color: #2c3e50;
+        }
+        .header-title {
+            text-align: center;
+            color: #2c3e50;
+            margin-bottom: 10px;
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 5px;
+        }
+        .header-title h2 {
+            margin: 2px 0;
+            color: #2980b9;
+            font-size: 13px;
+        }
+        .school-info {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 8px;
+            font-size: 11px;
+            font-weight: bold;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 10px;
+        }
+        th, td {
+            border: 1px solid #b0bec5;
+            padding: 4px 6px;
+            font-size: 10px;
+            vertical-align: middle;
+        }
+        th {
+            background-color: #eceff1;
+            color: #2c3e50;
+            text-align: center;
+        }
+        [contenteditable="true"] {
+            background-color: #eef9ff;
+            border-bottom: 1.5px dashed #007bff;
+            color: #1b4f72;
+            padding: 1px 4px;
+            outline: none;
+            display: inline-block;
+            min-width: 50px;
+            border-radius: 3px;
+        }
+        [contenteditable="true"]:focus {
+            background-color: #d0f0ff;
+            border-bottom: 2px solid #0056b3;
+        }
+        input[type="date"] {
+            background-color: #eef9ff;
+            border: 1.5px dashed #007bff;
+            color: #1b4f72;
+            padding: 2px 4px;
+            font-size: 10px;
+            border-radius: 3px;
+            outline: none;
+            cursor: pointer;
+        }
+        input[type="date"]:focus {
+            background-color: #d0f0ff;
+            border: 2px solid #0056b3;
+        }
+        .flex-row {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 10px;
+            font-size: 10.5px;
+        }
+        .print-btn-container {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        .print-btn {
+            background: linear-gradient(to right, #27ae60, #2ecc71);
+            color: white;
+            border: none;
+            padding: 12px 30px;
+            font-size: 15px;
+            font-weight: bold;
+            border-radius: 25px;
+            cursor: pointer;
+            box-shadow: 0 4px 10px rgba(39, 174, 96, 0.3);
+            transition: 0.3s;
+        }
+        .print-btn:hover {
+            background: linear-gradient(to right, #219653, #27ae60);
+            box-shadow: 0 6px 15px rgba(39, 174, 96, 0.4);
+            transform: translateY(-2px);
+        }
+        @media print {
+            body {
+                background: none;
+                padding: 0;
+            }
+            .print-btn-container {
+                display: none;
+            }
+            .page-container {
+                box-shadow: none;
+                width: 100%;
+                margin: 0;
+                padding: 10mm;
+                border-radius: 0;
+            }
+            [contenteditable="true"] {
+                background-color: transparent;
+                border-bottom: none;
+                color: #000;
+            }
+            input[type="date"] {
+                background-color: transparent;
+                border: none;
+                color: #000;
+                -webkit-appearance: none;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="print-btn-container">
+    <button class="print-btn" onclick="window.print()">🖨️ ಪ್ರಿಂಟ್ ಮಾಡಿ (Print TC)</button>
+</div>
+
+<div class="page-container">
+
+    <div class="header-title">
+        <h2>School Transfer Certificate / ಶಾಲಾ ವರ್ಗಾವಣೆ ಪ್ರಮಾಣ ಪತ್ರ</h2>
+    </div>
+
+    <div class="school-info">
+        <div>TC No. / ಟಿಸಿ ಸಂಖ್ಯೆ: <span contenteditable="true" style="width: 100px;">[00]</span></div>
+        <div>Academic Year / ಶೈಕ್ಷಣಿಕ ವರ್ಷ: <span contenteditable="true" style="width: 100px;">[2026-27]</span></div>
+    </div>
+
+    <div style="margin-bottom: 8px; font-size: 11px;">
+        <strong>School Name & Address / ಶಾಲೆಯ ಹೆಸರು ಮತ್ತು ವಿಳಾಸ:</strong><br>
+        <span contenteditable="true" style="width: 98%; min-height: 25px;">[ಶಾಲೆಯ ಹೆಸರು ಮತ್ತು ವಿಳಾಸವನ್ನು ಇಲ್ಲಿ ನಮೂದಿಸಿ]</span>
+    </div>
+
+    <table>
+        <tr>
+            <td style="width: 5%;"><strong>1.</strong></td>
+            <td style="width: 65%;">Admission No. / ಪ್ರವೇಶ ದಾಖಲಾತಿ ಸಂಖ್ಯೆ</td>
+            <td style="width: 30%;"><span contenteditable="true" style="width: 90%;">[ಸಂಖ್ಯೆ]</span></td>
+        </tr>
+        <tr>
+            <td><strong>2.</strong></td>
+            <td>Cumulative Record No. / Enrollment No. <br> ಸಂಚಿತ ದಾಖಲಾತಿ ಸಂಖ್ಯೆ</td>
+            <td><span contenteditable="true" style="width: 90%;">[ಸಂಖ್ಯೆ]</span></td>
+        </tr>
+        <tr>
+            <td><strong>3.</strong></td>
+            <td>Date of Admission To School <br> ಶಾಲೆಗೆ ಪ್ರವೇಶ ಪಡೆದ ದಿನಾಂಕ</td>
+            <td><input type="date"></td>
+        </tr>
+        <tr>
+            <td><strong>4.</strong></td>
+            <td>Name of the Student in full <br> ವಿದ್ಯಾರ್ಥಿಯ ಪೂರ್ಣ ಹೆಸರು</td>
+            <td><span contenteditable="true" style="width: 90%;">[ಹೆಸರು]</span></td>
+        </tr>
+        <tr>
+            <td><strong>5.</strong></td>
+            <td>Sex / ಲಿಂಗ (ಗಂಡು / ಹೆಣ್ಣು)</td>
+            <td><span contenteditable="true" style="width: 90%;">[ಲಿಂಗ]</span></td>
+        </tr>
+        <tr>
+            <td><strong>6.</strong></td>
+            <td>Nationality / ರಾಷ್ಟ್ರೀಯತೆ</td>
+            <td><span contenteditable="true" style="width: 90%;">भारतीय / Indian</span></td>
+        </tr>
+        <tr>
+            <td><strong>7.</strong></td>
+            <td>Religion / ಧರ್ಮ</td>
+            <td><span contenteditable="true" style="width: 90%;">[ಧರ್ಮ]</span></td>
+        </tr>
+        <tr>
+            <td><strong>8.</strong></td>
+            <td>Name of the Father / ತಂದೆಯ ಹೆಸರು</td>
+            <td><span contenteditable="true" style="width: 90%;">[ತಂದೆಯ ಹೆಸರು]</span></td>
+        </tr>
+        <tr>
+            <td><strong>9.</strong></td>
+            <td>Name of the Mother / ತಾಯಿಯ ಹೆಸರು</td>
+            <td><span contenteditable="true" style="width: 90%;">[ತಾಯಿಯ ಹೆಸರು]</span></td>
+        </tr>
+        <tr>
+            <td><strong>10.</strong></td>
+            <td>Whether the candidate belongs to Schedule Caste or Schedule Tribe? <br> ವಿದ್ಯಾರ್ಥಿಯು ಪರಿಶಿಷ್ಠ ಜಾತಿ ಅಥವಾ ಪರಿಶಿಷ್ಠ ವರ್ಗಕ್ಕೆ ಸೇರಿದವನಾಗಿದ್ದಾನೆಯೇ?</td>
+            <td><span contenteditable="true" style="width: 90%;">[ಹೌದು / ಇಲ್ಲ]</span></td>
+        </tr>
+        <tr>
+            <td><strong>11.</strong></td>
+            <td>Whether qualified for promotion to a Higher Standard? <br> ಮುಂದಿನ ತರಗತಿಗೆ ಉತ್ತೀರ್ಣಗೊಳಿಸಲು ಅರ್ಹನಾಗಿದ್ದಾನೆಯೇ?</td>
+            <td><span contenteditable="true" style="width: 90%;">[ಅರ್ಹನಾಗಿದ್ದಾನೆ]</span></td>
+        </tr>
+        <tr>
+            <td><strong>12.</strong></td>
+            <td>Student Date of Birth (in figures and words) <br> ವಿದ್ಯಾರ್ಥಿಯ ಹುಟ್ಟಿದ ದಿನಾಂಕ (ಅಂಕಿ ಮತ್ತು ಅಕ್ಷರಗಳಲ್ಲಿ)</td>
+            <td><input type="date"> <br><span contenteditable="true" style="width: 90%;">[ಅಕ್ಷರಗಳಲ್ಲಿ]</span></td>
+        </tr>
+        <tr>
+            <td><strong>13.</strong></td>
+            <td>Place, Taluka, District of Birth <br> ಹುಟ್ಟಿದ ಸ್ಥಳ, ತಾಲ್ಲೂಕು, ಜಿಲ್ಲೆ</td>
+            <td><span contenteditable="true" style="width: 90%;">[ಸ್ಥಳ, ತಾಲ್ಲೂಕು, ಜಿಲ್ಲೆ]</span></td>
+        </tr>
+        <tr>
+            <td><strong>14.</strong></td>
+            <td>Standard in which the student is studying at the time of leaving School <br> ಶಾಲೆ ಬಿಡುವಾಗ ವಿದ್ಯಾರ್ಥಿ ಓದುತ್ತಿದ್ದ ತರಗತಿ</td>
+            <td><span contenteditable="true" style="width: 90%;">[ತರಗತಿ]</span></td>
+        </tr>
+        <tr>
+            <td><strong>15.</strong></td>
+            <td>In case of pupil of Higher Standards Promoted to: <br> ಮುಂದಿನ ತರಗತಿಗೆ ಬಡ್ತಿ ಹೊಂದಿದ್ದರೆ: <br>
+                &nbsp;&nbsp;&nbsp; a) Languages Studied / ಭಾಷಾ ವಿಷಯಗಳು: <span contenteditable="true" style="width: 70%;">[ವಿಷಯಗಳು]</span><br>
+                &nbsp;&nbsp;&nbsp; b) Elective Studied / ಐಚ್ಛಿಕ ವಿಷಯಗಳು: <span contenteditable="true" style="width: 70%;">[ವಿಷಯಗಳು]</span>
+            </td>
+            <td><span contenteditable="true" style="width: 90%;">[ಬಡ್ತಿ ವಿವರ]</span></td>
+        </tr>
+        <tr>
+            <td><strong>16.</strong></td>
+            <td>Medium of Instructions / ಬೋಧನಾ ಮಾಧ್ಯಮ</td>
+            <td><span contenteditable="true" style="width: 90%;">[ಮಾಧ್ಯಮ]</span></td>
+        </tr>
+        <tr>
+            <td><strong>17.</strong></td>
+            <td>Whether the Student has paid all the fees due to School? <br> ಶಾಲೆಗೆ ಬಾಕಿ ಇರುವ ಎಲ್ಲಾ ಶುಲ್ಕಗಳನ್ನು ಪಾವತಿ ಮಾಡಿದ್ದಾನೆಯೇ?</td>
+            <td><span contenteditable="true" style="width: 90%;">[ಹೌದು]</span></td>
+        </tr>
+        <tr>
+            <td><strong>18.</strong></td>
+            <td>Fee Concession, if any (Nature and period to be specified) <br> ಶುಲ್ಕ ವಿನಾಯಿತಿ ಯಾವುದಾದರು ಇದ್ದಲ್ಲಿ</td>
+            <td><span contenteditable="true" style="width: 90%;">[ಯಾವುದೂ ಇಲ್ಲ]</span></td>
+        </tr>
+        <tr>
+            <td><strong>19.</strong></td>
+            <td>Scholarship if any (Nature and period to be specified) <br> ವಿದ್ಯಾರ್ಥಿ ವೇತನ ಯಾವುದಾದರು ಇದ್ದಲ್ಲಿ</td>
+            <td><span contenteditable="true" style="width: 90%;">[ಯಾವುದೂ ಇಲ್ಲ]</span></td>
+        </tr>
+        <tr>
+            <td><strong>20.</strong></td>
+            <td>Whether Medically Examined or not / ವೈದ್ಯಕೀಯ ಪರೀಕ್ಷೆ ಮಾಡಲಾಗಿದೆಯೇ?</td>
+            <td><span contenteditable="true" style="width: 90%;">[ಮಾಡಲಾಗಿದೆ]</span></td>
+        </tr>
+        <tr>
+            <td><strong>21.</strong></td>
+            <td>Month of student last attendance at the School <br> ಶಾಲೆಗೆ ವಿದ್ಯಾರ್ಥಿಯು ಕಡೆಯ ಬಾರಿ ಹಾಜರಾಗಿದ್ದ ದಿನಾಂಕ/ತಿಂಗಳು</td>
+            <td><input type="date"></td>
+        </tr>
+        <tr>
+            <td><strong>22.</strong></td>
+            <td>Date on which application for TC was received <br> ವರ್ಗಾವಣೆ ಪ್ರಮಾಣ ಪತ್ರಕ್ಕಾಗಿ ಅರ್ಜಿಯನ್ನು ಸ್ವೀಕರಿಸಿದ ದಿನಾಂಕ</td>
+            <td><input type="date"></td>
+        </tr>
+        <tr>
+            <td><strong>23.</strong></td>
+            <td>Number of School Days up to date of leaving in academic year <br> ಶಾಲೆ ಬಿಟ್ಟ ದಿನಾಂಕದವರೆಗಿನ ಶಾಲಾ ದಿನಗಳ ಸಂಖ್ಯೆ</td>
+            <td><span contenteditable="true" style="width: 90%;">[ದಿನಗಳು]</span></td>
+        </tr>
+        <tr>
+            <td><strong>24.</strong></td>
+            <td>Number of Total Days student attended in academic year <br> ವಿದ್ಯಾರ್ಥಿಯು ಹಾಜರಾಗಿದ್ದ ಶಾಲಾ ದಿನಗಳ ಒಟ್ಟು ಸಂಖ್ಯೆ</td>
+            <td><span contenteditable="true" style="width: 90%;">[ದಿನಗಳು]</span></td>
+        </tr>
+        <tr>
+            <td><strong>25.</strong></td>
+            <td>Character and Conduct / ನಡತೆ</td>
+            <td><span contenteditable="true" style="width: 90%;">Good / ಒಳ್ಳೆಯದು</span></td>
+        </tr>
+    </table>
+
+    <div class="flex-row">
+        <div style="text-align: center;">
+            <strong>School Seal / ಶಾಲೆಯ ಮೊಹರು</strong><br><br>
+            <span contenteditable="true" style="width: 120px; height: 40px; display: inline-block;">[ಮೊಹರು]</span>
+        </div>
+        <div style="text-align: right;">
+            <strong>Date of Issue / ನೀಡಿದ ದಿನಾಂಕ:</strong> <input type="date"><br><br>
+            <strong>Headmaster Sign / ಮುಖ್ಯೋಪಾಧ್ಯಾಯರ ಸಹಿ:</strong> <span contenteditable="true">[ಸಹಿ]</span>
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>
